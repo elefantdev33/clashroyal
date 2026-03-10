@@ -1,0 +1,129 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #222;
+}
+
+form{
+    width: 600px;
+    height: 700px;
+    box-shadow: 0 0 10px black;
+    margin: 100px auto;
+
+}
+
+.top-form{
+    background-color: aqua;
+    height: 50px;
+    position: relative;
+
+}
+
+
+.top-form a{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    text-decoration: none;
+    font-size:30px ;
+    text-align: center;
+    line-height: 50px;
+    color: black;
+}
+
+.top-form h3{
+    color: white;
+    font-size: 25px;
+    line-height: 50px;
+    padding-left: 50px;
+    text-align: center;
+}
+
+
+.first-name{
+    width: 100%;
+    background: none;
+    color: white;
+    border: none;
+    outline: none;
+    font-size: 25px;
+    padding: 10px;
+    border-bottom: 2px solid white;
+    margin-bottom: 20px;
+}
+
+.second-name{
+    width: 100%;
+    background: none;
+    color: white;
+    border: none;
+    outline: none;
+    font-size: 25px;
+    padding: 10px;
+    border-bottom: 2px solid white;
+    margin-bottom: 20px;
+}
+
+.bottom-form{
+    padding: 30px;
+ color: white;
+}
+
+fieldset{
+    padding: 30px;
+    color: white;
+}
+
+.bottom-form p{
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.input-left{
+    margin-left: 10px;
+}
+
+.Main{
+    margin-top: 20px;
+
+}
+
+ textarea{
+    width: 100%;
+    resize: none;
+    outline: none;
+    border: 2px solid white;
+    padding: 10px;
+    color: white;
+    background:none ;
+    height: 125px;
+    font-size: 20px;
+}
+
+button{
+    font-size: 15px;
+    text-decoration: none;
+    background: linear-gradient(45deg, #ba65ff, #70baff);
+    padding:  15px 40px;
+    border-radius: 20px;
+    color:white ;
+    margin: auto;
+    display: block;
+    margin-top: 25px;
+    outline: none;
+
+}

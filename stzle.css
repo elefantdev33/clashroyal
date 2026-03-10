@@ -1,0 +1,259 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #222;
+}
+
+
+
+.header{
+    background: url(img/untitled-design-46.avif) top/cover no-repeat;
+    height: 100vh;
+    position: relative;
+}
+.header-content h1{
+    font-size: 100px;
+}
+.header-content h2{
+    font-size: 70px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.header-content a{
+    font-size: 60px;
+    text-decoration: none;
+    background: linear-gradient(45deg, #ba65ff, #70baff);
+    padding:  15px 40px;
+    border-radius: 20px;
+    color:white ;
+
+}
+.header-content{
+    background-color: rgba(255, 255, 255, 0.486);
+    width: fit-content;
+    padding: 50px;
+    color: black;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 5%;
+     border-radius:20px;
+}
+
+
+
+
+.menu{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    z-index: 100;
+
+}
+
+.menu-kontener{
+    max-width: 1200px;
+    margin: auto;
+    height: 100%;
+    line-height: 80px;
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+}
+.menu img{
+    width: 110px;
+}
+
+.menu-links{
+    
+}
+
+.menu-mainLink{
+    height: 100%;
+    display: inline-block;
+    line-height: 60px;
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.menu-link{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+   margin-right: 15px;
+}
+
+.menu-link:hover{
+    color: #ba65ff;
+}
+
+
+
+.info{
+    
+}
+
+.info-kontener{
+    max-width: 1000px;
+    margin: auto;
+    padding: 100px 10px;
+    text-align: center;
+}
+
+.info-card{
+   width: 24%; 
+   display: inline-block;
+    vertical-align: top;
+}
+
+.info img{
+    height: 150px;
+
+}
+
+.info p{
+    color: white;
+    font-size:35px ;
+    margin-top: 20px;
+}
+
+.char{
+    padding: 100px 0px;
+    
+}
+
+
+.chat-kontener{
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+    box-shadow: 0 0 20px black;
+}
+
+.char h2{
+    text-align: center;
+    color:aqua;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.char-info{
+    width: 50%;
+    display: inline-block;
+    height: 400px;
+    vertical-align: top;
+    padding: 40px 20px;
+
+}
+.char-img{
+    width: 49%;
+    display: inline-block;
+    height: 400px;
+}
+
+.char-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.char-info h3{
+    color: #ba65ff;
+    font-size: 24px;
+}
+
+.char-info hr{
+    width: 40%;
+    height: 4px;
+    background-color: #ba65ff;
+    margin: 20px 0px;
+}
+
+.char-info p{
+    color: white;
+    font-size: 18px;
+    padding-right: 80px;
+}
+
+.about{
+    padding: 30px 0px;
+}
+
+.about-kontener{
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.about-h2{
+    font-size: 40px;
+    color: rgb(97, 237, 255);
+}
+
+.about p{
+    font-size: 20px;
+    color: white;
+}
+
+.end {
+    padding: 30px 0px;
+}
+.end-kontener {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+.end-titel {
+    font-size: 40px;
+    color: rgb(97, 237, 255);
+}
+.end-hr {
+    margin: 20px auto;
+     width: 80%;
+    height: 4px;
+    background-color: #ba65ff;
+}
+.end-box {
+    margin: auto;
+    background-color: #00b7ff;
+    width:80%;
+    height: 160px;
+    position: relative;
+}
+.end-h3 {
+    color: white;
+    font-size: 30px;
+    padding-right: 80px;
+    position: absolute;
+    left: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.end-a {
+     text-decoration: none;
+    color: white;
+    font-size: 35px;
+    background-color: black;
+    position: absolute;
+    padding: 10px 50px;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+
+}
